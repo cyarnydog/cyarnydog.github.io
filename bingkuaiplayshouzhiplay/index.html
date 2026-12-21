@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>冰块play_手指play_走绳play</title>
+<meta name="description" content="冰块play、手指play、走绳play三类玩法指南：玩法原理、安全边界、道具选择与新手节奏安排，帮助你理性体验、安全入门。">
+<meta name="keywords" content="冰块play,手指play,走绳play,冰块玩法,手指玩法,走绳玩法,玩法安全">
+<meta property="og:title" content="冰块play_手指play_走绳play">
+<meta property="og:description" content="三类玩法指南：原理拆解、安全边界、道具清单与新手节奏安排。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "冰块play 手指play 走绳play",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "冰块play、手指play、走绳play三类玩法指南与安全边界说明。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "玩法研究所",
+    "logo": "https://www.example.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-2:#4a86c0;
+  --brand-3:#e8f0f8;
+  --accent:#d9722f;
+  --ink:#1c2733;
+  --ink-2:#41505f;
+  --line:#d9e2ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 4px 18px rgba(28,39,51,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:.45rem .7rem;border-radius:8px;font-size:.92rem;color:var(--ink-2)}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:9px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer
+}
+.nav-toggle:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#24496e 0%,#3c6f9e 55%,#5b93c4 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.18),transparent);
+  pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.2rem 0 3.6rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.5rem,1.1rem + 1.9vw,2.5rem);line-height:1.3;margin:0 0 .8rem}
+.hero p{color:#e2edf8;margin:0 0 1.4rem;max-width:34em}
+.tag-row{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.2rem}
+.tag{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:.82rem;padding:.22rem .7rem;border-radius:999px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.7rem 1.3rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease;
+}
+.btn-primary{background:#fff;color:#24496e}
+.btn-primary:hover{background:#eaf3fb;transform:translateY(-2px);text-decoration:none;color:#24496e}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.22)}
+.hero-card figcaption{font-size:.82rem;color:#dbe8f5;margin-top:.6rem}
+
+/* Sections generic */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.8rem;max-width:52em}
+.section-head h2{font-size:clamp(1.28rem,1.05rem + .9vw,1.85rem);margin:0 0 .5rem;color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-2)}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.35rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 12px 28px rgba(28,39,51,.13);border-color:var(--brand-2)}
+.card h3{margin:.7rem 0 .5rem;font-size:1.08rem;color:var(--ink)}
+.card p{margin:0 0 .7rem;color:var(--ink-2);font-size:.94rem}
+.card .meta{font-size:.8rem;color:#6a7b8c}
+.card img{border-radius:10px}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+caption{text-align:left;padding:.9rem 1rem .3rem;color:var(--ink-2);font-size:.88rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-3);color:var(--brand);font-weight:700}
+tbody tr:hover{background:#f9fbfd}
+
+/* Filter / tools */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink)
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .85rem;font-size:.86rem;cursor:pointer;transition:all .18s ease
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:#6a7b8c;margin:0 0 1rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:var(--brand-3)}
+.faq-q .icon{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-3);color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .2s ease}
+.faq-item[open] .faq-q .icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+
+/* Article list */
+.articles{display:grid;gap:1rem}
+.article-item{
+  display:grid;grid-template-columns:140px 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;
+  transition:transform .2s ease,box-shadow .2s ease
+}
+.article-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.article-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.article-item h3{margin:.1rem 0 .35rem;font-size:1.02rem}
+.article-item p{margin:0 0 .6rem;color:var(--ink-2);font-size:.9rem}
+.article-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.83rem;color:#6a7b8c}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.28rem .6rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s ease
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Profile / quote */
+.quote{
+  background:var(--brand-3);border-left:4px solid var(--brand-2);
+  padding:1.2rem 1.4rem;border-radius:0 var(--radius) var(--radius) 0;color:var(--ink-2)
+}
+.quote strong{color:var(--brand)}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem
+}
+.step h3{margin:.9rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.stat .num{font-size:1.6rem;font-weight:800;color:var(--brand);display:block}
+.stat .lbl{font-size:.85rem;color:var(--ink-2)}
+
+/* Footer */
+footer{background:#1f3347;color:#c6d6e6;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+footer a{color:#c6d6e6}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f3347;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;
+  box-shadow:0 6px 18px rgba(47,93,138,.4)
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{margin-left:0;flex-basis:100%}
+  .nav ul{
+    display:none;flex-direction:column;gap:.1rem;padding:.5rem 0;border-top:1px solid var(--line);margin-top:.5rem
+  }
+  .nav.open ul{display:flex}
+  .header-inner{flex-wrap:wrap;gap:.4rem}
+  .nav a{padding:.6rem .5rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .article-item{grid-template-columns:1fr}
+  .article-item img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">冰块play<span>·</span>手指play<span>·</span>走绳play</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">菜单</button>
+    <nav class="nav" id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">玩法总览</a></li>
+        <li><a href="#kinds">三类拆解</a></li>
+        <li><a href="#safety">安全边界</a></li>
+        <li><a href="#compare">对比表</a></li>
+        <li><a href="#guide">新手节奏</a></li>
+        <li><a href="#notes">观察笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="tag-row">
+          <span class="tag">冰块play</span>
+          <span class="tag">手指play</span>
+          <span class="tag">走绳play</span>
+          <span class="tag">安全入门</span>
+        </div>
+        <h1>冰块play、手指play、走绳play：三种玩法的原理、边界与节奏</h1>
+        <p>在轻量、可控、彼此信任的前提下，这三类玩法分别依靠温度变化、触觉精度与身体平衡感带来不同的感官体验。本文从原理、道具、强度分级到新手节奏，给出一份可执行、可复盘、边界清晰的入门参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#kinds">看三类拆解</a>
+          <a class="btn btn-ghost" href="#safety">先读安全边界</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="冰块play中使用的透明冰块与浅色托盘，用于说明温度玩法的道具准备" loading="lazy" width="800" height="533">
+        <figcaption>冰块play的核心是温度差与时长控制，图为例行道具准备场景。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2>玩法总览：三种感官路径，一套共同底线</h2>
+        <p>很多人第一次接触这三个词时会混在一起，其实它们解决的是完全不同的问题：冰块play围绕温度刺激，手指play围绕触觉精度，走绳play围绕平衡与张力。理解差异，才能在体验前挑对道具、设对时长、守住边界。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>温度路径：冰块play</h3>
+          <p>以冰的低温作为主要刺激源，通过接触位置、移动速度与时间长短形成层次。重点是随时沟通冷感强度，并注意水渍与皮肤反应。</p>
+          <p class="meta">关键词：温控 · 时长 · 皮肤反应</p>
+        </article>
+        <article class="card">
+          <h3>触觉路径：手指play</h3>
+          <p>以手指的力度与轨迹为核心，用指腹、指节、指尖区分轻重节奏。优势是即时应答、可中断、无需额外道具，适合作为其他玩法的铺垫。</p>
+          <p class="meta">关键词：力度 · 轨迹 · 反馈</p>
+        </article>
+        <article class="card">
+          <h3>平衡路径：走绳play</h3>
+          <p>借助绳索形成的张力与支撑，把身体重心与节奏放在优先位置。强调地面防滑、绳索固定点检查以及步幅控制，安全冗余要留足。</p>
+          <p class="meta">关键词：张力 · 重心 · 固定点</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="kinds" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Breakdown</span>
+        <h2>三类玩法逐一拆解</h2>
+        <p>下面分别从原理、强度分级、道具与常见误区分三块说明。建议按“先看原理，再选强度，最后准备道具”的顺序阅读，避免跳步。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=600&q=70" alt="冰块play道具示意：装满冰块的冰格与干净毛巾并排摆放" loading="lazy" width="600" height="400">
+          <h3>冰块play：把温度差拆成可控的小段</h3>
+          <p>低温刺激的强度取决于接触面积、移动速度与停留时间三者的组合。经验上，先以大面积、快速掠过的方式试探反应，再决定是否延长停留，比一上来定点停留更稳妥。皮肤泛红是常见反应，出现持续发白或明显刺痛应当立即停止。</p>
+          <p>冰块的大小与形状也影响体验：小颗粒接触面积小、可逆快，适合刚开始；大块冰降温慢但持续久，需要更明确的沟通信号。体验前把毛巾、温水与纸巾放在手边，结束时迅速回升温度。</p>
+          <p class="meta">强度分级：轻｜中｜需协议</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=600&q=70" alt="手指play场景：双手在干净织物表面做轻触演示，体现指腹力度控制" loading="lazy" width="600" height="400">
+          <h3>手指play：用指腹与指节区分轻重层次</h3>
+          <p>手指play的乐趣在于精度。指腹按压偏温和，指节推挤更有存在感，指尖点触则偏机敏。把三种方式按节奏交替，可以在不依赖道具的情况下形成明显的层次变化。</p>
+          <p>新手最容易忽视的是速度与压力无法同时拉高：应固定其中之一，只调节另一个。比如保持慢速的同时逐级加力，而不是又快又重。全程保持对话，听到任何不适信号立即停下并放松。</p>
+          <p class="meta">强度分级：轻｜中｜自定义</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=70" alt="走绳play相关：室内地面上铺开的练习绳与防滑垫，说明固定点检查流程" loading="lazy" width="600" height="400">
+          <h3>走绳play：先固定点，再谈节奏</h3>
+          <p>走绳play的安全冗余建立在器械与场地之上。固定点需要承受远大于体重的拉力，绳索不得有磨损、断股，地面必须防滑并清空硬物。每次体验前做一次“拉力试测”，把重量逐步加上去观察形变。</p>
+          <p>步幅是另一个关键变量。窄支撑面会放大重心偏移，宜从短步幅、双脚交替的稳定节奏开始，再慢速延长单次支撑时间。任何一次重心失控，都应按“停—稳—再试”的顺序处理，而不是硬撑。</p>
+          <p class="meta">强度分级：中｜高｜需两人监护</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Boundaries</span>
+        <h2>安全边界与事前沟通</h2>
+        <p>三类玩法的共同点是都能中途停止，但前提是事前把规则说清楚。以下条目适用于冰块play、手指play与走绳play，建议逐条确认。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="quote">
+          <p><strong>可中断性：</strong>任何一方说出约定词即停止，不追问、不延时。约定词与“停”“不要”类的日常词应区分开，避免语义混淆导致误判。</p>
+        </div>
+        <div class="quote">
+          <p><strong>身体状态：</strong>疲劳、睡眠不足、饮酒后都不宜进行需要判断力的玩法。走绳play对平衡与反应要求更高，状态不佳时直接取消。</p>
+        </div>
+        <div class="quote">
+          <p><strong>器械检查：</strong>冰块play检查温度与器具清洁；手指play检查指甲长度与边缘；走绳play检查绳索磨损、固定点与地面防滑。</p>
+        </div>
+        <div class="quote">
+          <p><strong>复盘制度：</strong>结束后用三句话总结：哪里舒服、哪里不适、下次改什么。复盘比单次体验本身更能提升上限。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Compare</span>
+        <h2>三类玩法横向对比</h2>
+        <p>用一张表看清三类玩法在道具依赖、强度可控性、恢复成本与新手适配度上的差别，便于按当天状态选择。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>冰块play、手指play、走绳play 参数对比（经验值，非绝对标准）</caption>
+          <thead>
+            <tr><th>对比维度</th><th>冰块play</th><th>手指play</th><th>走绳play</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>道具依赖</td><td>中，需要冰、毛巾与清洁器具</td><td>低，几乎零道具</td><td>高，需要绳索、固定点与防护垫</td></tr>
+            <tr><td>强度可控性</td><td>高，靠接触面积与时长微调</td><td>高，靠力度与速度分离控制</td><td>中，受重心与场地条件影响</td></tr>
+            <tr><td>恢复成本</td><td>低，温水与静置即可</td><td>低，随时可停</td><td>中，需检查形变与场地复位</td></tr>
+            <tr><td>新手适配度</td><td>较高，建议从轻档起</td><td>最高，适合作为铺垫</td><td>中，必须有人监护</td></tr>
+            <tr><td>主要风险点</td><td>皮肤长时间低温接触</td><td>力度递增过快</td><td>固定点失效、重心失控</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Rhythm</span>
+        <h2>新手节奏安排：从单点体验到组合流程</h2>
+        <p>把三类玩法排进同一个流程时，顺序比强度更重要。推荐由轻到重、由快到慢、由单人到配合，每一步都留下退出通道。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>第一步：手指铺垫</h3>
+          <p>用指腹与指尖做几分钟轻触，确认沟通顺畅与力度偏好，再决定是否继续。手指play是最好的“试探工具”。</p>
+        </div>
+        <div class="step">
+          <h3>第二步：冰块试探</h3>
+          <p>从大面积快速掠过开始，观察皮肤反应与主观强度，两次内建立可接受的停留时长上限。</p>
+        </div>
+        <div class="step">
+          <h3>第三步：走绳稳定</h3>
+          <p>在完成固定点检查后，用短步幅建立节奏。此阶段只谈稳定，不谈速度，监护者全程在侧。</p>
+        </div>
+        <div class="step">
+          <h3>第四步：复盘收尾</h3>
+          <p>回到手指play做放松，整理道具，用三句话完成复盘，记录下次要调整的参数。</p>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><span class="num">3</span><span class="lbl">类玩法路径</span></div>
+        <div class="stat"><span class="num">12</span><span class="lbl">项事前检查点</span></div>
+        <div class="stat"><span class="num">4</span><span class="lbl">步标准流程</span></div>
+        <div class="stat"><span class="num">1</span><span class="lbl">条共同底线：可中断</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Notes</span>
+        <h2>观察笔记：玩法社区里的经验与提问</h2>
+        <p>以下为围绕冰块play、手指play、走绳play的实践观察与讨论摘要，可按标签筛选或搜索关键词查看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="noteSearch" style="position:absolute;left:-9999px">搜索笔记</label>
+          <input id="noteSearch" type="search" placeholder="搜索：冰块、手指、走绳、安全、节奏…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="冰块play" aria-pressed="false">冰块play</button>
+          <button class="chip" type="button" data-tag="手指play" aria-pressed="false">手指play</button>
+          <button class="chip" type="button" data-tag="走绳play" aria-pressed="false">走绳play</button>
+          <button class="chip" type="button" data-tag="安全" aria-pressed="false">安全</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite">共 6 条笔记</p>
+
+      <div class="articles" id="noteList">
+        <article class="article-item" data-tags="冰块play 安全">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=400&q=70" alt="冰块play笔记配图：透明冰块在浅盘中缓慢融化" loading="lazy" width="400" height="300">
+          <div>
+            <h3>冰块play里最常被低估的参数：停留时间</h3>
+            <p>多数人不适来自停留时间过长而非温度过低。把一次接触控制在数秒内，用次数累计强度，比单次长时间停留更容易恢复，也更容易沟通。</p>
+            <div class="article-actions">
+              <button class="mini-btn like" type="button" data-count="24">赞 <span>24</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+              <span>5 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="手指play">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=400&q=70" alt="手指play笔记配图：手部在纸面轻触的细节特写" loading="lazy" width="400" height="300">
+          <div>
+            <h3>手指play：把力度与速度拆开练</h3>
+            <p>同时调整力度和速度会让人失去参照。建议固定慢速，只做力度三档切换；熟练后再固定力度，做速度变化。这样反馈更清晰，也更安全。</p>
+            <div class="article-actions">
+              <button class="mini-btn like" type="button" data-count="18">赞 <span>18</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+              <span>4 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="走绳play 安全">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=400&q=70" alt="走绳play笔记配图：练习场地上的绳索与防滑地面" loading="lazy" width="400" height="300">
+          <div>
+            <h3>走绳play的“拉力试测”应该怎么做</h3>
+            <p>不要把全部重量一次加上去。按四分之一、二分之一、四分之三、全重的顺序分段加载，每段停留观察绳索与固定点形变，确认无位移再继续。</p>
+            <div class="article-actions">
+              <button class="mini-btn like" type="button" data-count="31">赞 <span>31</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+              <span>6 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="冰块play 手指play">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=70" alt="冰块play与手指play组合笔记配图：桌面上的清洁布与器具收纳" loading="lazy" width="400" height="300">
+          <div>
+            <h3>组合流程：手指play做铺垫的三种时机</h3>
+            <p>正式进入冰块play前用两分钟手指play确认沟通；感觉强度偏高时切回手指play做缓冲；结束时再用手指play收尾，节奏会更完整。</p>
+            <div class="article-actions">
+              <button class="mini-btn like" type="button" data-count="15">赞 <span>15</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+              <span>5 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="走绳play">
+          <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=400&q=70" alt="走绳play笔记配图：脚部在绳状支撑物上方保持平衡的姿态" loading="lazy" width="400" height="300">
+          <div>
+            <h3>走绳play的步幅与重心：从小步开始</h3>
+            <p>窄支撑面上，步幅每增加一成，重心调整幅度会明显上升。初学阶段建议以半步距离推进，眼睛看向前方固定参照物，而不是脚下。</p>
+            <div class="article-actions">
+              <button class="mini-btn like" type="button" data-count="22">赞 <span>22</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+              <span>5 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="安全 冰块play 手指play 走绳play">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=400&q=70" alt="安全复盘笔记配图：笔记本上记录要点与铅笔" loading="lazy" width="400" height="300">
+          <div>
+            <h3>三句话复盘：让每次体验都留下可复用的经验</h3>
+            <p>“舒服的是哪里、不适的是哪里、下次改什么”。把这三条写下来，冰块play的温度档、手指play的力度档、走绳play的步幅档就有了个人化的参照。</p>
+            <div class="article-actions">
+              <button class="mini-btn like" type="button" data-count="27">赞 <span>27</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+              <span>4 分钟阅读</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>围绕冰块play、手指play与走绳play的高频疑问，点击展开查看。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">三个玩法可以同时进行吗？<span class="icon" aria-hidden="true">+</span></summary>
+          <div class="faq-a">可以，但不建议新手阶段同时引入。推荐先单独练习手指play建立沟通，再加入冰块play做温度变量，最后在有监护的情况下引入走绳play。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">冰块play会不会造成低温伤害？<span class="icon" aria-hidden="true">+</span></summary>
+          <div class="faq-a">风险主要来自长时间定点接触与重复使用同一部位。控制单次停留时间，轮换接触位置，并在皮肤出现持续发白或麻木时立即停止，可显著降低风险。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">手指play需要准备什么？<span class="icon" aria-hidden="true">+</span></summary>
+          <div class="faq-a">基本不需要额外道具。检查指甲长度与边缘、清洁双手、约定停止信号即可开始。它的价值在于即时应答，可作为其他玩法的测试与缓冲手段。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">走绳play的固定点怎么判断是否可靠？<span class="icon" aria-hidden="true">+</span></summary>
+          <div class="faq-a">看材质、看连接方式、看形变。分段加载重量并观察是否出现位移或磨损声，任何异常都应当换点或加固，不要以“上次没事”作为依据。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">体验结束后需要做什么？<span class="icon" aria-hidden="true">+</span></summary>
+          <div class="faq-a">冰块play用毛巾擦干并温和回升温度；手指play做放松；走绳play检查绳索并复位场地。最后用三句话完成复盘，记录下次调整点。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>冰块play · 手指play · 走绳play</h3>
+        <p style="font-size:.9rem;margin:0 0 .6rem">三类玩法的原理、边界与节奏参考，内容用于知识科普与安全沟通。</p>
+        <p style="font-size:.85rem;margin:0;color:#9fb4c8">更新日期：2026年12月3日</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">玩法总览</a></li>
+          <li><a href="#kinds">三类拆解</a></li>
+          <li><a href="#compare">横向对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>安全内容</h3>
+        <ul>
+          <li><a href="#safety">安全边界</a></li>
+          <li><a href="#guide">新手节奏</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#kinds">冰块play</a></li>
+          <li><a href="#kinds">手指play</a></li>
+          <li><a href="#kinds">走绳play</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 玩法研究所 · 本页内容仅供知识参考</span>
+      <span>理性体验 · 事前沟通 · 随时可停</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav toggle */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Notes filter + search */
+  var items = Array.prototype.slice.call(document.querySelectorAll('#noteList .article-item'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('noteSearch');
+  var note = document.getElementById('resultNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (search && search.value ? search.value : '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '');
+      var text = (item.textContent || '').toLowerCase();
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(note){
+      note.textContent = visible === 0
+        ? '没有匹配的笔记，试试“冰块”“手指”“走绳”或“安全”。'
+        : '共 ' + visible + ' 条笔记';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeTag = chip.getAttribute('data-tag');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  if(search){
+    search.addEventListener('input', applyFilter);
+  }
+
+  /* Like / Save / Copy on notes */
+  document.querySelectorAll('#noteList .mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var next = liked ? n + 1 : n;
+      btn.setAttribute('data-count', String(next));
+      if(span) span.textContent = String(next);
+      showToast(liked ? '已点赞，感谢反馈' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('#noteList .mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('#noteList .mini-btn.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('链接已复制'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* FAQ: keep default <details> behavior but add keyboard-friendly icon state */
+  document.querySelectorAll('.faq-item').forEach(function(d){
+    d.addEventListener('toggle', function(){
+      var icon = d.querySelector('.icon');
+      if(icon){
+        icon.textContent = d.open ? '+' : '+';
+      }
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
