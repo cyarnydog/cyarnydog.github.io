@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>av77久久_av77久久品牌官网_av77久久最新活动</title>
+<meta name="description" content="av77久久品牌官方网站，提供av77久久旗下产品资讯、活动介绍、用户社区与常见问题解答，了解av77久久的一站式服务与最新动态。">
+<meta name="keywords" content="av77久久,av77久久官网,av77久久品牌,av77久久活动">
+<meta property="og:title" content="av77久久_av77久久品牌官网_av77久久最新活动">
+<meta property="og:description" content="av77久久品牌官方网站，提供av77久久旗下产品资讯、活动介绍、用户社区与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1c5c8f;
+  --brand-deep:#123c5e;
+  --brand-light:#3f8ecb;
+  --accent:#e8803a;
+  --accent-soft:#f7b673;
+  --bg:#f4f7fb;
+  --bg-alt:#e7eef6;
+  --surface:#ffffff;
+  --text:#1b2532;
+  --text-soft:#4a5a6c;
+  --line:#d3dee9;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,60,94,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  font-size:1rem;
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.08rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none}
+.nav-links{
+  display:flex;gap:1.1rem;margin-left:auto;flex-wrap:wrap;
+}
+.nav-links a{
+  color:var(--text-soft);font-size:.95rem;font-weight:500;
+  padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;
+}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 58%,var(--brand-light));
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero-lead{color:rgba(255,255,255,.9);font-size:1.05rem;max-width:34rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d06f2b;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.28);
+  background:rgba(255,255,255,.12);padding:.5rem;
+}
+.hero-figure img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--accent-soft)}
+.hero-stats div span{font-size:.84rem;color:rgba(255,255,255,.82)}
+
+/* Sections */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:1.9rem}
+.section-head p{color:var(--text-soft);margin:0}
+.eyebrow{
+  display:inline-block;color:var(--brand);font-weight:700;
+  font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.4rem;
+}
+.bg-white{background:var(--surface)}
+.bg-alt{background:var(--bg-alt)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--text-soft);font-size:.93rem;margin-bottom:.7rem}
+.card .tagline{font-size:.78rem;color:var(--brand);font-weight:700;margin-bottom:.35rem}
+.card-img{
+  border-radius:10px;overflow:hidden;margin-bottom:.9rem;background:var(--bg-alt);
+}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.05)}
+
+/* Filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;flex:1 1 240px;max-width:340px;
+}
+.search-box input{
+  border:0;outline:0;font-size:.95rem;width:100%;background:transparent;color:var(--text);font-family:inherit;
+}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--text-soft);
+  padding:.36rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip.active{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep)}
+.empty-tip{color:var(--text-soft);font-size:.92rem;padding:1rem 0}
+
+/* Article / detail */
+.article-list{display:grid;gap:1.2rem}
+.article{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.5rem;transition:.22s;
+}
+.article:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.article h3{margin-bottom:.4rem}
+.article .meta{font-size:.8rem;color:var(--text-soft);margin-bottom:.6rem}
+.article .meta b{color:var(--brand);font-weight:600}
+.article p{font-size:.94rem;color:var(--text-soft);margin-bottom:.9rem}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:var(--surface);
+  border-radius:999px;padding:.3rem .85rem;font-size:.84rem;
+  color:var(--text-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.act-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.act-btn:active{transform:scale(.96)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.fact-list{display:grid;gap:.7rem;margin-top:1.2rem}
+.fact-list li{display:flex;gap:.7rem;font-size:.94rem;color:var(--text-soft)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.75rem;line-height:1.9}
+
+/* FAQ */
+.faq-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--text);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ind{color:var(--accent);font-size:1.15rem;transition:transform .25s;flex-shrink:0}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--text-soft);margin:0}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 18px 44px rgba(18,60,94,.22);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:36rem;margin:0 auto 1.4rem}
+
+/* Footer */
+footer.site-footer{
+  background:#0f2e47;color:#c3d4e3;padding:2.8rem 0 1.6rem;font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer a{color:#c3d4e3}
+footer a:hover{color:var(--accent-soft)}
+footer li{margin-bottom:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8fa8bd;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,60,94,.3);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,46,71,.6);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--surface);border-radius:16px;max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.32);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--text-soft)}
+.modal .close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.55rem 1.3rem;cursor:pointer;font-family:inherit;font-size:.92rem;
+}
+.modal .close:hover{background:var(--brand-deep)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:64px}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 5%;gap:.2rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem 0;border-bottom:1px solid var(--bg-alt)}
+  .hero{padding:2.6rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .cta{padding:2rem 1.2rem;border-radius:16px}
+  .article{padding:1.1rem}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">av77<span>久久</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#service">品牌服务</a>
+      <a href="#news">最新动态</a>
+      <a href="#community">用户社区</a>
+      <a href="#about">关于我们</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">av77久久 · 品牌官方网站</span>
+        <h1>av77久久：让每一次选择都值得信赖</h1>
+        <p class="hero-lead">
+          av77久久以稳健的服务体系与持续更新的内容体验为核心，为不同地区、不同使用习惯的用户提供清晰、可靠、易上手的解决方案。我们把品质与透明度放在首位，用长期主义的方式经营每一次相遇。
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#service">查看品牌服务</a>
+          <a class="btn btn-ghost" href="#news">了解最新动态</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>服务经验积累</span></div>
+          <div><strong>68 座</strong><span>覆盖城市与地区</span></div>
+          <div><strong>96%</strong><span>用户满意度反馈</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=70" alt="av77久久团队在现代办公空间协作的工作场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Service -->
+  <section id="service" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Service</span>
+        <h2>av77久久品牌服务</h2>
+        <p>围绕av77久久的核心业务，我们把服务拆解为可感知、可验证的环节，让用户在每个触点都能获得明确回应。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=70" alt="av77久久服务团队为用户提供一对一咨询" loading="lazy"></div>
+          <div class="tagline">专属顾问</div>
+          <h3>一对一需求沟通</h3>
+          <p>av77久久为每位用户配备专属沟通通道，从初次咨询到落地执行，全程由同一位顾问跟进，避免信息断层，提升解决问题的效率。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=640&q=70" alt="av77久久内容运营团队整理资料与版本记录" loading="lazy"></div>
+          <div class="tagline">内容更新</div>
+          <h3>持续更新的内容库</h3>
+          <p>av77久久坚持周期性更新内容与信息条目，确保用户看到的说明、活动、提示都处于有效状态，减少因信息滞后带来的困扰。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=640&q=70" alt="av77久久售后支持人员在电脑前处理用户反馈" loading="lazy"></div>
+          <div class="tagline">反馈响应</div>
+          <h3>快速响应的反馈体系</h3>
+          <p>用户提交的每一条意见都会进入av77久久的处理队列，我们承诺在约定时间内给出明确答复，并把共性问题沉淀为服务改进项。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="bg-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News & Insights</span>
+        <h2>av77久久最新动态与解读</h2>
+        <p>精选av77久久近期发布的活动、资讯与深度解读，按主题筛选或直接搜索，快速找到你关心的内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索av77久久动态、活动或解读" aria-label="搜索动态内容">
+        </div>
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="活动">活动</button>
+        <button class="chip" data-cat="资讯">资讯</button>
+        <button class="chip" data-cat="解读">解读</button>
+        <button class="chip" data-cat="产品">产品</button>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-cat="活动" data-keywords="av77久久 冬季 活动 会员">
+          <h3>av77久久冬季会员活动开启，多档权益同步上线</h3>
+          <div class="meta"><b>活动</b> · 2026年11月28日 · 阅读约 3 分钟</div>
+          <p>av77久久冬季会员活动正式启动，本次围绕使用体验优化推出多档权益，涵盖内容优先体验、专属咨询通道与服务升级回访。活动期间，av77久久将分阶段公布参与方式与时间节点，用户可通过官网公告了解完整细则，避免错过关键时间窗口。</p>
+          <div class="actions">
+            <button class="act-btn like-btn">👍 点赞 <span class="num">128</span></button>
+            <button class="act-btn save-btn">☆ 收藏</button>
+            <button class="act-btn copy-btn" data-link="#news">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="资讯" data-keywords="av77久久 官网 升级 改版">
+          <h3>av77久久官网信息架构调整，查找路径更直观</h3>
+          <div class="meta"><b>资讯</b> · 2026年11月20日 · 阅读约 2 分钟</div>
+          <p>为改善用户的查找效率，av77久久官网对信息架构进行了系统梳理，将服务介绍、动态资讯与常见问题重新归类，减少了层层跳转的情形。调整后，用户从首页进入目标内容的平均点击次数明显下降，页面加载也更轻快。</p>
+          <div class="actions">
+            <button class="act-btn like-btn">👍 点赞 <span class="num">96</span></button>
+            <button class="act-btn save-btn">☆ 收藏</button>
+            <button class="act-btn copy-btn" data-link="#news">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="解读" data-keywords="av77久久 选择 判断 指南">
+          <h3>如何判断一个品牌是否值得长期关注？以av77久久为例</h3>
+          <div class="meta"><b>解读</b> · 2026年11月12日 · 阅读约 4 分钟</div>
+          <p>判断一个品牌是否值得长期关注，通常看三点：信息是否透明、问题是否有回应、承诺是否能兑现。av77久久在这三方面的做法是，把服务条目公开在官网可查，把反馈处理情况定期汇总，把已承诺的调整在约定周期内完成，并用公告的形式说明进度。</p>
+          <div class="actions">
+            <button class="act-btn like-btn">👍 点赞 <span class="num">214</span></button>
+            <button class="act-btn save-btn">☆ 收藏</button>
+            <button class="act-btn copy-btn" data-link="#news">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="产品" data-keywords="av77久久 产品 体验 设计">
+          <h3>av77久久产品体验设计：把复杂留给后台，把简单留给用户</h3>
+          <div class="meta"><b>产品</b> · 2026年11月4日 · 阅读约 3 分钟</div>
+          <p>av77久久在近期的产品迭代中，重点优化了操作流程与信息层级。团队把用户最常做的几个动作前置到首屏，把低频设置收进二级页面，同时统一了按钮、提示与状态的视觉语言，让新用户不需要反复摸索就能完成主要操作。</p>
+          <div class="actions">
+            <button class="act-btn like-btn">👍 点赞 <span class="num">157</span></button>
+            <button class="act-btn save-btn">☆ 收藏</button>
+            <button class="act-btn copy-btn" data-link="#news">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="资讯" data-keywords="av77久久 用户 回访 满意度">
+          <h3>av77久久公布三季度用户回访结果，满意度保持稳定</h3>
+          <div class="meta"><b>资讯</b> · 2026年10月26日 · 阅读约 2 分钟</div>
+          <p>av77久久三季度用户回访已完成，结果显示用户对响应速度与说明清晰度的评价稳中有升。回访同时收集到关于自助查询功能的具体建议，av77久久已将这些建议纳入后续迭代清单，并将在完成后通过官网同步进展。</p>
+          <div class="actions">
+            <button class="act-btn like-btn">👍 点赞 <span class="num">73</span></button>
+            <button class="act-btn save-btn">☆ 收藏</button>
+            <button class="act-btn copy-btn" data-link="#news">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="article" data-cat="活动" data-keywords="av77久久 城市 沙龙 交流">
+          <h3>av77久久城市交流沙龙回顾：把用户请到现场听真实声音</h3>
+          <div class="meta"><b>活动</b> · 2026年10月15日 · 阅读约 3 分钟</div>
+          <p>本季av77久久城市交流沙龙围绕使用场景与实际痛点展开，参与的团队成员记录了用户提出的每一条困惑，并在现场给出可执行的解决路径。后续av77久久会把高频问题整理为公开说明，方便更多人查阅，减少重复沟通的成本。</p>
+          <div class="actions">
+            <button class="act-btn like-btn">👍 点赞 <span class="num">141</span></button>
+            <button class="act-btn save-btn">☆ 收藏</button>
+            <button class="act-btn copy-btn" data-link="#news">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的av77久久内容，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section id="community" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>av77久久用户社区</h2>
+        <p>社区是av77久久与用户建立长期连接的地方。我们鼓励真实分享、理性讨论，让经验在交流中流动。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=760&q=70" alt="av77久久用户在社区活动中交流使用经验" loading="lazy"></div>
+          <h3>经验分享区</h3>
+          <p>用户可以在这里记录自己的使用心得、疑难排查过程与实用技巧。av77久久会定期挑选有代表性的内容做整理，帮助更多人少走弯路。</p>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=760&q=70" alt="av77久久线下交流会上用户与团队面对面沟通" loading="lazy"></div>
+          <h3>问答互助区</h3>
+          <p>遇到问题时，可先在问答区检索相似内容；若未找到答案，可直接发起提问。av77久久团队会参与重点问题的跟进，确保讨论有结论、有闭环。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-alt">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>关于av77久久</h2>
+        <p>av77久久成立于多年之前，从一个小规模的团队起步，逐步建立起以用户为中心的运营与服务机制。我们相信，一个品牌的价值不体现在宣传语上，而体现在用户遇到问题时是否能被认真对待。</p>
+        <p>多年来，av77久久在内容建设、服务流程与团队协作上持续投入，形成了一套稳定、可复用的工作方法。我们把这些方法沉淀为公开说明，让用户看得见、查得到，也让每一次改进都有据可循。</p>
+        <ul class="fact-list">
+          <li>坚持信息透明，服务条目与更新记录均在官网可查</li>
+          <li>重视反馈闭环，用户意见有回应、有跟进、有结论</li>
+          <li>鼓励理性交流，社区管理以规则先行、以事实为据</li>
+          <li>关注长期价值，不追逐短期噱头，稳步推进迭代</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="av77久久团队成员围桌讨论服务改进方案" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>av77久久常见问题</h2>
+        <p>这里汇总了用户咨询频率最高的若干问题，若仍未解决你的疑问，可通过页面底部的方式联系我们。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">av77久久的主要服务范围包括哪些？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>av77久久的服务范围覆盖咨询沟通、内容查询、活动参与与反馈跟进等环节。用户可以从官网页面的服务介绍中了解各环节的具体内容，也可以直接联系顾问获得针对性说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在av77久久官网看到的信息是否会及时更新？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>av77久久采用周期性更新的方式维护官网信息，活动、公告与说明类内容会在生效前完成发布，过期的内容会及时标注或下架，减少用户因信息滞后产生误判的可能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到问题如何向av77久久反馈？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>用户可以通过社区问答区或专属沟通通道提交反馈。av77久久会将反馈纳入处理队列，并在约定时间内回复；对于共性问题，我们会整理为公开说明，供更多用户参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">av77久久的活动信息在哪里查看？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>所有公开活动信息均发布在本页面的“最新动态”区域，并可按“活动”标签筛选。活动的时间、参与方式与注意事项会在公告中完整说明，建议以官方发布内容为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">av77久久如何保障用户信息的安全？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>av77久久对用户信息采取最小必要原则收集，并在内部建立访问权限管理机制。未经授权，任何个人信息不会被用于服务之外的目的，相关说明可在官网隐私条款中查阅。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-white" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>加入av77久久，开启更从容的体验</h2>
+        <p>无论你是初次了解av77久久，还是长期关注我们的老用户，都可以通过社区、动态与顾问通道与我们保持联系。每一次真实的交流，都是我们改进的起点。</p>
+        <button class="btn btn-primary" id="joinBtn">获取品牌咨询入口</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>av77久久</h4>
+        <p>av77久久致力于以透明、稳健的方式提供服务，把用户的真实体验放在首位，持续优化每一个细节。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#service">品牌服务</a></li>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#community">用户社区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">反馈渠道</a></li>
+          <li><a href="#community">经验分享</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系信息</h4>
+        <ul>
+          <li>工作时间：周一至周日 9:00 – 21:00</li>
+          <li>邮箱：service@av77jiujiu.example</li>
+          <li>服务覆盖：全国 68 座城市</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 av77久久 品牌官方网站 保留所有权利</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">av77久久品牌咨询入口</h3>
+    <p>感谢你对av77久久的关注。我们的顾问会在工作时间内响应咨询请求，你可以先浏览官网的服务介绍与常见问题，准备好在沟通中需要说明的具体需求，这样能更快获得针对性的回复。</p>
+    <p>如果你希望优先了解近期活动与权益说明，建议先查看“最新动态”区域并筛选对应标签，公告内容会同步更新。</p>
+    <button class="close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var v = parseInt(num.textContent, 10);
+      num.textContent = liked ? v + 1 : v - 1;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夾' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + (btn.dataset.link || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('已选中链接，请手动复制');
+        });
+      } else {
+        showToast('已选中链接，请手动复制');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function filterArticles(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(art){
+      var catOk = (currentCat === 'all') || (art.dataset.cat === currentCat);
+      var text = (art.textContent + ' ' + (art.dataset.keywords || '')).toLowerCase();
+      var keyOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && keyOk;
+      art.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      filterArticles();
+    });
+  });
+  searchInput.addEventListener('input', filterArticles);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 咨询入口弹窗 */
+  var mask = document.getElementById('modalMask');
+  var joinBtn = document.getElementById('joinBtn');
+  var modalClose = document.getElementById('modalClose');
+  joinBtn.addEventListener('click', function(){ mask.classList.add('show'); modalClose.focus(); });
+  modalClose.addEventListener('click', function(){ mask.classList.remove('show'); joinBtn.focus(); });
+  mask.addEventListener('click', function(e){ if(e.target === mask){ mask.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ mask.classList.remove('show'); }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "av77久久",
+  "alternateName": "av77久久品牌官方网站",
+  "url": "https://www.av77jiujiu.example/",
+  "description": "av77久久品牌官方网站，提供av77久久旗下产品资讯、活动介绍、用户社区与常见问题解答。",
+  "email": "service@av77jiujiu.example",
+  "areaServed": "CN",
+  "foundingDate": "2014",
+  "sameAs": ["https://www.av77jiujiu.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "av77久久",
+  "url": "https://www.av77jiujiu.example/",
+  "inLanguage": "zh-CN",
+  "publisher": { "@type": "Organization", "name": "av77久久" }
+}
+</script>
+</body>
+</html>
